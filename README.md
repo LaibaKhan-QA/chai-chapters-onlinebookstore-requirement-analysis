@@ -1,2 +1,8 @@
 # Assignment:1 chai&chapters-onlinebookstore-requirement-analysis
-Requirement analysis for Chai &amp; Chapters, an Urdu and English online bookstore. Includes functional and non-functional requirements, user stories, Gherkin acceptance criteria and sprint planning. 10Pearls Shine QA internship assignment by Laiba Khan.
+The full requirement analysis is in the Word file in this repository.
+To read it, click the file and press **Download**.
+
+## What's inside
+Functional and non-functional requirements, user stories, Gherkin acceptance criteria, edge cases and negative scenarios, and sprint planning with a sprint backlog and product backlog.
+
+**Author:** Laiba Khan, QA Intern
