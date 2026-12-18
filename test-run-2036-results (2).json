@@ -1,0 +1,1625 @@
+{
+  "testRun": {
+    "id": 2036,
+    "name": "Chai & Chapters Test Run 1 - Build 1.0",
+    "status": "completed",
+    "executionDate": "2026-12-18T13:46:08.503Z"
+  },
+  "executions": [
+    {
+      "id": "exec-0",
+      "testCaseId": 69133,
+      "testCaseNumber": 3,
+      "testCaseName": "TC-REG-03: Password length and rule boundaries during registration [Negative, Regression, Automation Candidate]",
+      "sectionPaths": [
+        "Password Rules"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7019
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-01",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "failed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-1",
+      "testCaseId": 69141,
+      "testCaseNumber": 11,
+      "testCaseName": "TC-LOG-05: Session expires after 30 minutes of inactivity [Regression]",
+      "sectionPaths": [
+        "Logout and Session"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7022
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-02",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "failed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-2",
+      "testCaseId": 69131,
+      "testCaseNumber": 1,
+      "testCaseName": "TC-REG-01: Register a new account with valid details [Smoke, Regression, Automation Candidate]",
+      "sectionPaths": [
+        "Valid Registration"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7017
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-01",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-3",
+      "testCaseId": 69132,
+      "testCaseNumber": 2,
+      "testCaseName": "TC-REG-02: Register with an email that is already registered [Negative, Regression, Automation Candidate]",
+      "sectionPaths": [
+        "Email Rules"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7018
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-01",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-4",
+      "testCaseId": 69135,
+      "testCaseNumber": 5,
+      "testCaseName": "TC-REG-05: Reject invalid mobile numbers [Negative, Regression]",
+      "sectionPaths": [
+        "Mobile and Required Fields"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7020
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-01",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-5",
+      "testCaseId": 69136,
+      "testCaseNumber": 6,
+      "testCaseName": "TC-REG-06: Submit the registration form with all fields empty [Negative]",
+      "sectionPaths": [
+        "Mobile and Required Fields"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7020
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-01",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-6",
+      "testCaseId": 69137,
+      "testCaseNumber": 7,
+      "testCaseName": "TC-LOG-01: Log in with valid credentials [Smoke, Regression, Automation Candidate]",
+      "sectionPaths": [
+        "Login"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7021
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-02",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-7",
+      "testCaseId": 69138,
+      "testCaseNumber": 8,
+      "testCaseName": "TC-LOG-02: Log in with a wrong password [Negative, Regression, Automation Candidate]",
+      "sectionPaths": [
+        "Login"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7021
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-02",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-8",
+      "testCaseId": 69139,
+      "testCaseNumber": 9,
+      "testCaseName": "TC-LOG-03: Login form rejects SQL injection text [Negative]",
+      "sectionPaths": [
+        "Login"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7021
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-02",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-9",
+      "testCaseId": 69140,
+      "testCaseNumber": 10,
+      "testCaseName": "TC-LOG-04: Log out and press the browser Back button [Regression]",
+      "sectionPaths": [
+        "Logout and Session"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7022
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-02",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-10",
+      "testCaseId": 69143,
+      "testCaseNumber": 13,
+      "testCaseName": "TC-LOG-07: Reset the password using a valid link and log in with the new password [Regression, Automation Candidate]",
+      "sectionPaths": [
+        "Password Reset"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7023
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-16",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-11",
+      "testCaseId": 69144,
+      "testCaseNumber": 14,
+      "testCaseName": "TC-LOG-08: Reset link expires after 30 minutes [Negative]",
+      "sectionPaths": [
+        "Password Reset"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7023
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-16",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "blocked",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-12",
+      "testCaseId": 69145,
+      "testCaseNumber": 15,
+      "testCaseName": "TC-LOG-09: Reset link cannot be used twice [Negative]",
+      "sectionPaths": [
+        "Password Reset"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7023
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-16",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-13",
+      "testCaseId": 69153,
+      "testCaseNumber": 23,
+      "testCaseName": "TC-CAT-08: Search using Urdu script [Regression]",
+      "sectionPaths": [
+        "Search"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7025
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-04",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "failed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-14",
+      "testCaseId": 69154,
+      "testCaseNumber": 24,
+      "testCaseName": "TC-CAT-09: Filter books by Urdu language [Regression]",
+      "sectionPaths": [
+        "Language Filter"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7026
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-05",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-15",
+      "testCaseId": 69155,
+      "testCaseNumber": 25,
+      "testCaseName": "TC-DET-01: View full details of a book [Smoke, Regression]",
+      "sectionPaths": [
+        "Book Details"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7027
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-06",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-16",
+      "testCaseId": 69156,
+      "testCaseNumber": 26,
+      "testCaseName": "TC-DET-02: Stock status shows In stock, Low stock and Out of stock [Regression]",
+      "sectionPaths": [
+        "Book Details"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7027
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-06",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-17",
+      "testCaseId": 69158,
+      "testCaseNumber": 28,
+      "testCaseName": "TC-DET-04: Read a book sample without logging in [Regression]",
+      "sectionPaths": [
+        "Book Sample"
+      ],
+      "priority": "low",
+      "sectionScopeIds": [
+        7028
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-07",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-18",
+      "testCaseId": 69159,
+      "testCaseNumber": 29,
+      "testCaseName": "TC-CRT-01: Add an in-stock book to the cart [Smoke, Regression, Automation Candidate]",
+      "sectionPaths": [
+        "Add to Cart"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7029
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-08",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-19",
+      "testCaseId": 69160,
+      "testCaseNumber": 30,
+      "testCaseName": "TC-CRT-02: Add several books and check item count and subtotal [Regression]",
+      "sectionPaths": [
+        "Add to Cart"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7029
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-08",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-20",
+      "testCaseId": 69161,
+      "testCaseNumber": 31,
+      "testCaseName": "TC-CRT-03: Quantity boundaries when adding a book [Negative, Regression, Automation Candidate]",
+      "sectionPaths": [
+        "Add to Cart"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7029
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-08",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "failed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-21",
+      "testCaseId": 69162,
+      "testCaseNumber": 32,
+      "testCaseName": "TC-CRT-04: Quantity higher than the available stock [Negative]",
+      "sectionPaths": [
+        "Add to Cart"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7029
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-08",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-22",
+      "testCaseId": 69163,
+      "testCaseNumber": 33,
+      "testCaseName": "TC-CRT-05: Out-of-stock book cannot be added to the cart [Negative, Regression]",
+      "sectionPaths": [
+        "Add to Cart"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7029
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-08",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-23",
+      "testCaseId": 69165,
+      "testCaseNumber": 35,
+      "testCaseName": "TC-CRT-07: Remove a book from the cart [Smoke, Regression, Automation Candidate]",
+      "sectionPaths": [
+        "Manage Cart"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7030
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-09",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-24",
+      "testCaseId": 69174,
+      "testCaseNumber": 44,
+      "testCaseName": "TC-CHK-09: Gift note length boundaries [Negative, Regression, Automation Candidate]",
+      "sectionPaths": [
+        "Gift Note"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7034
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-11",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "failed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-25",
+      "testCaseId": 69175,
+      "testCaseNumber": 45,
+      "testCaseName": "TC-CHK-10: Double-click on Place Order [Negative, Regression]",
+      "sectionPaths": [
+        "Order Placement Edge Cases"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7035
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-10",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "failed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-26",
+      "testCaseId": 69177,
+      "testCaseNumber": 47,
+      "testCaseName": "TC-CHK-12: Order confirmation shows the order ID and sends an email and an SMS [Smoke, Regression]",
+      "sectionPaths": [
+        "Order Confirmation"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7036
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-12",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "failed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-27",
+      "testCaseId": 69176,
+      "testCaseNumber": 46,
+      "testCaseName": "TC-CHK-11: Book sells out before payment is completed [Negative]",
+      "sectionPaths": [
+        "Order Placement Edge Cases"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7035
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-10",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "blocked",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-28",
+      "testCaseId": 69178,
+      "testCaseNumber": 48,
+      "testCaseName": "TC-ACC-01: Add a book to the wishlist [Regression]",
+      "sectionPaths": [
+        "Wishlist"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7037
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-13",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-29",
+      "testCaseId": 69180,
+      "testCaseNumber": 50,
+      "testCaseName": "TC-ACC-03: Move a wishlist book to the cart [Regression]",
+      "sectionPaths": [
+        "Wishlist"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7037
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-13",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-30",
+      "testCaseId": 69181,
+      "testCaseNumber": 51,
+      "testCaseName": "TC-ACC-04: Update profile details and change the password [Regression]",
+      "sectionPaths": [
+        "Profile and Addresses"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7038
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-14",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-31",
+      "testCaseId": 69182,
+      "testCaseNumber": 52,
+      "testCaseName": "TC-ACC-05: Add and edit a saved delivery address [Regression]",
+      "sectionPaths": [
+        "Profile and Addresses"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7038
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-14",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-32",
+      "testCaseId": 69183,
+      "testCaseNumber": 53,
+      "testCaseName": "TC-ACC-06: Save an address with a required field empty [Negative]",
+      "sectionPaths": [
+        "Profile and Addresses"
+      ],
+      "priority": "low",
+      "sectionScopeIds": [
+        7038
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-14",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-33",
+      "testCaseId": 69184,
+      "testCaseNumber": 54,
+      "testCaseName": "TC-ACC-07: View order history [Regression]",
+      "sectionPaths": [
+        "Order History"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7039
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-15",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-34",
+      "testCaseId": 69185,
+      "testCaseNumber": 55,
+      "testCaseName": "TC-ADM-01: Administrator adds a new book [Smoke, Regression]",
+      "sectionPaths": [
+        "Book Management"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7040
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-17",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-35",
+      "testCaseId": 69187,
+      "testCaseNumber": 57,
+      "testCaseName": "TC-ADM-03: Price and stock boundary values in the admin panel [Negative, Regression, Automation Candidate]",
+      "sectionPaths": [
+        "Book Management"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7040
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-17",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-36",
+      "testCaseId": 69188,
+      "testCaseNumber": 58,
+      "testCaseName": "TC-ADM-04: Duplicate ISBN is rejected [Negative]",
+      "sectionPaths": [
+        "Book Management"
+      ],
+      "priority": "low",
+      "sectionScopeIds": [
+        7040
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-17",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-37",
+      "testCaseId": 69189,
+      "testCaseNumber": 59,
+      "testCaseName": "TC-ADM-05: Customer cannot open an admin page [Negative, Regression]",
+      "sectionPaths": [
+        "Access Control"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7041
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-17",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-38",
+      "testCaseId": 69190,
+      "testCaseNumber": 60,
+      "testCaseName": "TC-NFR-01: Catalog, search and details pages load within 3 seconds [Regression]",
+      "sectionPaths": [
+        "Performance"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7042
+      ],
+      "automationFlags": [],
+      "jiraReference": "NFR-01",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "failed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-39",
+      "testCaseId": 69191,
+      "testCaseNumber": 61,
+      "testCaseName": "TC-NFR-02: Site uses HTTPS and redirects HTTP to HTTPS [Regression]",
+      "sectionPaths": [
+        "Security"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7043
+      ],
+      "automationFlags": [],
+      "jiraReference": "NFR-02",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-40",
+      "testCaseId": 69192,
+      "testCaseNumber": 62,
+      "testCaseName": "TC-NFR-03: Account pages are blocked when the user is not logged in [Negative, Regression]",
+      "sectionPaths": [
+        "Security"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7043
+      ],
+      "automationFlags": [],
+      "jiraReference": "NFR-02",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-41",
+      "testCaseId": 69194,
+      "testCaseNumber": 64,
+      "testCaseName": "TC-NFR-05: Main workflow works on Chrome, Firefox, Edge and Safari [Regression]",
+      "sectionPaths": [
+        "Compatibility"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7044
+      ],
+      "automationFlags": [],
+      "jiraReference": "NFR-07",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "blocked",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-42",
+      "testCaseId": 69195,
+      "testCaseNumber": 65,
+      "testCaseName": "TC-NFR-06: Keyboard navigation and image alt text [Regression]",
+      "sectionPaths": [
+        "Accessibility"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7045
+      ],
+      "automationFlags": [],
+      "jiraReference": "NFR-05",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-43",
+      "testCaseId": 69196,
+      "testCaseNumber": 66,
+      "testCaseName": "TC-NFR-07: Urdu text is displayed right to left without broken characters [Regression]",
+      "sectionPaths": [
+        "Localization"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7046
+      ],
+      "automationFlags": [],
+      "jiraReference": "NFR-08",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-44",
+      "testCaseId": 69197,
+      "testCaseNumber": 67,
+      "testCaseName": "TC-NFR-08: System handles 1,000 users at the same time [Regression, Automation Candidate]",
+      "sectionPaths": [
+        "Load"
+      ],
+      "priority": "low",
+      "sectionScopeIds": [
+        7047
+      ],
+      "automationFlags": [],
+      "jiraReference": "NFR-06",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "blocked",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-45",
+      "testCaseId": 69146,
+      "testCaseNumber": 16,
+      "testCaseName": "TC-CAT-01: Homepage catalog shows cover, title, author and price in PKR [Smoke, Regression]",
+      "sectionPaths": [
+        "Catalog Display"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7024
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-03",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-46",
+      "testCaseId": 69147,
+      "testCaseNumber": 17,
+      "testCaseName": "TC-CAT-02: Browse books by category [Smoke, Regression, Automation Candidate]",
+      "sectionPaths": [
+        "Catalog Display"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7024
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-03",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-47",
+      "testCaseId": 69149,
+      "testCaseNumber": 19,
+      "testCaseName": "TC-CAT-04: Search for a book by author [Regression, Automation Candidate]",
+      "sectionPaths": [
+        "Search"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7025
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-04",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-48",
+      "testCaseId": 69151,
+      "testCaseNumber": 21,
+      "testCaseName": "TC-CAT-06: Search with no matching result [Negative]",
+      "sectionPaths": [
+        "Search"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7025
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-04",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-49",
+      "testCaseId": 69152,
+      "testCaseNumber": 22,
+      "testCaseName": "TC-CAT-07: Search box rejects script text safely [Negative]",
+      "sectionPaths": [
+        "Search"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7025
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-04",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-50",
+      "testCaseId": 69166,
+      "testCaseNumber": 36,
+      "testCaseName": "TC-CHK-01: Place an order with Cash on Delivery [Smoke, Regression, Automation Candidate]",
+      "sectionPaths": [
+        "Payment Methods"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7031
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-10",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-51",
+      "testCaseId": 69167,
+      "testCaseNumber": 37,
+      "testCaseName": "TC-CHK-02: Pay with a valid debit or credit card [Smoke, Regression]",
+      "sectionPaths": [
+        "Payment Methods"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7031
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-10",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-52",
+      "testCaseId": 69171,
+      "testCaseNumber": 41,
+      "testCaseName": "TC-CHK-06: Checkout with required delivery details missing [Negative]",
+      "sectionPaths": [
+        "Checkout Details"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7033
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-10",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-53",
+      "testCaseId": 69172,
+      "testCaseNumber": 42,
+      "testCaseName": "TC-CHK-07: Guest tries to check out [Negative, Regression]",
+      "sectionPaths": [
+        "Checkout Details"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7033
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-10",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-54",
+      "testCaseId": 69173,
+      "testCaseNumber": 43,
+      "testCaseName": "TC-CHK-08: Order total includes the delivery charge [Regression]",
+      "sectionPaths": [
+        "Checkout Details"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7033
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-10",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-55",
+      "testCaseId": 69168,
+      "testCaseNumber": 38,
+      "testCaseName": "TC-CHK-03: Pay with a JazzCash or Easypaisa wallet [Regression]",
+      "sectionPaths": [
+        "Payment Methods"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7031
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-10",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "blocked",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-56",
+      "testCaseId": 69170,
+      "testCaseNumber": 40,
+      "testCaseName": "TC-CHK-05: Wallet payment fails because of a low balance [Negative]",
+      "sectionPaths": [
+        "Payment Failures"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7032
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-10",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "blocked",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-57",
+      "testCaseId": 69157,
+      "testCaseNumber": 27,
+      "testCaseName": "TC-DET-03: Open the details page of a book that does not exist [Negative]",
+      "sectionPaths": [
+        "Book Details"
+      ],
+      "priority": "low",
+      "sectionScopeIds": [
+        7027
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-06",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-58",
+      "testCaseId": 69148,
+      "testCaseNumber": 18,
+      "testCaseName": "TC-CAT-03: Search for a book by title [Smoke, Regression, Automation Candidate]",
+      "sectionPaths": [
+        "Search"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7025
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-04",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-59",
+      "testCaseId": 69164,
+      "testCaseNumber": 34,
+      "testCaseName": "TC-CRT-06: Change the quantity of a book in the cart [Regression, Automation Candidate]",
+      "sectionPaths": [
+        "Manage Cart"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7030
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-09",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "failed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-60",
+      "testCaseId": 69179,
+      "testCaseNumber": 49,
+      "testCaseName": "TC-ACC-02: Guest clicks Add to Wishlist [Negative]",
+      "sectionPaths": [
+        "Wishlist"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7037
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-13",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-61",
+      "testCaseId": 69186,
+      "testCaseNumber": 56,
+      "testCaseName": "TC-ADM-02: Administrator edits the price and stock of a book [Regression]",
+      "sectionPaths": [
+        "Book Management"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7040
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-17",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-62",
+      "testCaseId": 69193,
+      "testCaseNumber": 63,
+      "testCaseName": "TC-NFR-04: Layout works on a 360 px wide phone screen [Regression]",
+      "sectionPaths": [
+        "Compatibility"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7044
+      ],
+      "automationFlags": [],
+      "jiraReference": "NFR-07",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-63",
+      "testCaseId": 69150,
+      "testCaseNumber": 20,
+      "testCaseName": "TC-CAT-05: Search ignores letter case and accepts partial words [Regression, Automation Candidate]",
+      "sectionPaths": [
+        "Search"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7025
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-04",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "failed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-64",
+      "testCaseId": 69134,
+      "testCaseNumber": 4,
+      "testCaseName": "TC-REG-04: Reject invalid email formats [Negative, Automation Candidate]",
+      "sectionPaths": [
+        "Email Rules"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7018
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-01",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-65",
+      "testCaseId": 69142,
+      "testCaseNumber": 12,
+      "testCaseName": "TC-LOG-06: Request a password reset link [Regression]",
+      "sectionPaths": [
+        "Password Reset"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7023
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-16",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-66",
+      "testCaseId": 69169,
+      "testCaseNumber": 39,
+      "testCaseName": "TC-CHK-04: Card payment is declined [Negative, Regression]",
+      "sectionPaths": [
+        "Payment Failures"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7032
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-10",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 408,
+      "executedByName": "Laiba Khan",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    }
+  ],
+  "summary": {
+    "total": 67,
+    "passed": 51,
+    "failed": 10,
+    "skipped": 0,
+    "duration": 0
+  }
+}

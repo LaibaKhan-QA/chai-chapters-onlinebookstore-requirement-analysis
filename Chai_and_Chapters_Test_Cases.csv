@@ -1,0 +1,240 @@
+﻿"Test Case ID","Section","Test Scenario","Preconditions","Test Steps","Expected Result","Priority","Test Type","Requirement ID"
+"TC-REG-01","01 User Registration","Register a new account with valid details","Visitor is not logged in; the email is not registered","1. Open the Register page
+2. Enter name ""Ayesha Khan"", a new email, mobile 03001234567 and password Books2026
+3. Click Register","- Account is created
+- Message ""Welcome to Chai & Chapters"" is shown
+- User can log in with the new credentials","High","Smoke; Regression; Automation Candidate","FR-01"
+"TC-REG-02","01 User Registration","Register with an email that is already registered","Account exists for reader@example.com","1. Open the Register page
+2. Enter valid details using the email reader@example.com
+3. Click Register","- Account is not created
+- Message ""This email is already registered"" is shown","High","Negative; Regression; Automation Candidate","FR-01"
+"TC-REG-03","01 User Registration","Password length and rule boundaries during registration","Visitor is on the Register page; all other fields are valid","1. Enter a 7-character password (Abcde12) and click Register
+2. Enter an 8-character password (Abcdef12) and click Register
+3. Enter a 64-character password with letters and numbers and click Register
+4. Enter a 65-character password and click Register
+5. Enter ""onlyletters"" and then ""12345678"" and click Register each time","- 7 characters: error ""minimum 8 characters""
+- 8 and 64 characters: accepted
+- 65 characters: error ""maximum 64 characters""
+- Letters only: error ""must include a number""
+- Numbers only: error ""must include a letter""","High","Negative; Regression; Automation Candidate","FR-01"
+"TC-REG-04","01 User Registration","Reject invalid email formats","Visitor is on the Register page","1. Enter reader.example.com as the email and click Register
+2. Repeat with reader@@example.com, reader@, ""reader @example.com"" and @example.com","- Message ""Enter a valid email address"" is shown for every value
+- No account is created","Medium","Negative; Automation Candidate","FR-01"
+"TC-REG-05","01 User Registration","Reject invalid mobile numbers","Visitor is on the Register page; all other fields are valid","1. Enter 0300123456 (10 digits) and click Register
+2. Enter 030012345678 (12 digits), 03A01234567 and 13001234567
+3. Enter 03001234567 (11 digits)","- 10 digits, 12 digits, letters and a number not starting with 03 are rejected with a clear message
+- 11 digits starting with 03 is accepted","Medium","Negative; Regression","FR-01"
+"TC-REG-06","01 User Registration","Submit the registration form with all fields empty","Visitor is on the Register page","1. Leave every field empty
+2. Click Register","- Each required field shows its own error message
+- No account is created","Medium","Negative","FR-01"
+"TC-LOG-01","02 Login, Logout and Password Reset","Log in with valid credentials","A registered user exists","1. Open the Login page
+2. Enter the registered email and correct password
+3. Click Login","- User is taken to the homepage
+- User name is shown in the page header","High","Smoke; Regression; Automation Candidate","FR-02"
+"TC-LOG-02","02 Login, Logout and Password Reset","Log in with a wrong password","A registered user exists","1. Open the Login page
+2. Enter the registered email and a wrong password
+3. Click Login","- User is not logged in
+- Message ""Incorrect email or password"" is shown","High","Negative; Regression; Automation Candidate","FR-02"
+"TC-LOG-03","02 Login, Logout and Password Reset","Login form rejects SQL injection text","Visitor is on the Login page","1. Enter ' OR '1'='1 as the email and any password
+2. Click Login","- User is not logged in
+- Message ""Incorrect email or password"" is shown
+- No database error or technical detail is displayed","High","Negative","FR-02"
+"TC-LOG-04","02 Login, Logout and Password Reset","Log out and press the browser Back button","User is logged in","1. Click Logout
+2. Press the browser Back button","- Account pages are not displayed
+- Login page is shown","Medium","Regression","FR-02"
+"TC-LOG-05","02 Login, Logout and Password Reset","Session expires after 30 minutes of inactivity","User is logged in with 2 books in the cart","1. Leave the site idle for 31 minutes
+2. Click any page
+3. Log in again and open the cart","- Message ""Your session has expired"" is shown
+- Login page is displayed
+- After logging in, the 2 books are still in the cart","Medium","Regression","FR-02"
+"TC-LOG-06","02 Login, Logout and Password Reset","Request a password reset link","A registered user exists","1. Open the Forgot Password page
+2. Enter the registered email and submit
+3. Open the test email inbox","- Message ""Check your email for the reset link"" is shown
+- A reset link email is received","Medium","Regression","FR-16"
+"TC-LOG-07","02 Login, Logout and Password Reset","Reset the password using a valid link and log in with the new password","A reset link was requested less than 30 minutes ago","1. Open the reset link
+2. Enter a new valid password and submit
+3. Log in with the new password","- Password is changed
+- Login with the new password succeeds
+- Login with the old password fails","High","Regression; Automation Candidate","FR-16"
+"TC-LOG-08","02 Login, Logout and Password Reset","Reset link expires after 30 minutes","A reset link was requested","1. Wait 31 minutes after the request
+2. Open the reset link","- Message that the link has expired is shown
+- The password cannot be changed with this link","Medium","Negative","FR-16"
+"TC-LOG-09","02 Login, Logout and Password Reset","Reset link cannot be used twice","A password was already reset using a link","1. Open the same reset link again","- Message that the link is no longer valid is shown
+- The password cannot be changed again","Medium","Negative","FR-16"
+"TC-CAT-01","03 Browse, Search and Filter","Homepage catalog shows cover, title, author and price in PKR","Catalog contains books","1. Open the homepage
+2. Look at the list of books","- Each book shows cover, title, author and price in PKR (for example Rs. 1,250)
+- Books are listed a page at a time","High","Smoke; Regression","FR-03"
+"TC-CAT-02","03 Browse, Search and Filter","Browse books by category","Catalog contains books in several categories","1. Open the homepage
+2. Select the category ""Poetry""","- Only books from the Poetry category are listed
+- Each book shows cover, title, author and price","High","Smoke; Regression; Automation Candidate","FR-03"
+"TC-CAT-03","03 Browse, Search and Filter","Search for a book by title","Book ""The Alchemist"" exists","1. Open the homepage
+2. Type ""The Alchemist"" in the search box
+3. Click Search","- Search results are displayed
+- The first result is titled ""The Alchemist""
+- Each result shows cover, author and price","High","Smoke; Regression; Automation Candidate","FR-04"
+"TC-CAT-04","03 Browse, Search and Filter","Search for a book by author","Books by a known author exist","1. Type an author name in the search box
+2. Click Search","- All books by that author are listed","High","Regression; Automation Candidate","FR-04"
+"TC-CAT-05","03 Browse, Search and Filter","Search ignores letter case and accepts partial words","Book ""The Alchemist"" exists","1. Search for ""alche""
+2. Search for ""ALCHEMIST""
+3. Search for ""alchemist""","- ""The Alchemist"" appears in the results for all three searches","Medium","Regression; Automation Candidate","FR-04"
+"TC-CAT-06","03 Browse, Search and Filter","Search with no matching result","Catalog contains books","1. Search for ""zzxqy123""","- Message ""No books found"" is shown
+- Links to the main categories are offered","Medium","Negative","FR-04"
+"TC-CAT-07","03 Browse, Search and Filter","Search box rejects script text safely","Visitor is on the homepage","1. Type <script>alert(1)</script> in the search box
+2. Click Search","- No script runs
+- Message ""No books found"" is shown
+- The typed text is shown as plain text","High","Negative","FR-04"
+"TC-CAT-08","03 Browse, Search and Filter","Search using Urdu script","Urdu books exist in the catalog","1. Type an Urdu title in Urdu script in the search box
+2. Click Search","- Matching Urdu titles are listed
+- Text is aligned right to left with no broken characters","Medium","Regression","FR-04"
+"TC-CAT-09","03 Browse, Search and Filter","Filter books by Urdu language","Fiction category contains Urdu and English books","1. Open the Fiction category
+2. Select the language filter ""Urdu""","- Only Urdu books are listed
+- The number of results is updated","Medium","Regression","FR-05"
+"TC-DET-01","04 Book Details and Sample","View full details of a book","A book with complete data exists","1. Open the homepage
+2. Click a book","- Details page shows description, author, publisher, language, ISBN, price, rating and stock status","High","Smoke; Regression","FR-06"
+"TC-DET-02","04 Book Details and Sample","Stock status shows In stock, Low stock and Out of stock","Books exist with 10 copies, 2 copies and 0 copies","1. Open the details page of the book with 10 copies
+2. Open the details page of the book with 2 copies
+3. Open the details page of the book with 0 copies","- Statuses shown are ""In stock"", ""Low stock"" and ""Out of stock""
+- Out-of-stock book has the Add to Cart button disabled","Medium","Regression","FR-06"
+"TC-DET-03","04 Book Details and Sample","Open the details page of a book that does not exist","A link to a removed book is available","1. Open the link to the removed book","- A friendly ""Book not found"" page is shown
+- A link back to the catalog is offered","Low","Negative","FR-06"
+"TC-DET-04","04 Book Details and Sample","Read a book sample without logging in","Visitor is not logged in; the book has a sample","1. Open a book details page
+2. Click ""Read Sample""","- The first pages of the book are displayed
+- The visitor is not asked to log in","Low","Regression","FR-07"
+"TC-CRT-01","05 Shopping Cart","Add an in-stock book to the cart","A book is in stock","1. Open the details page of the book
+2. Click Add to Cart","- Book is added to the cart
+- The cart icon shows the new item count","High","Smoke; Regression; Automation Candidate","FR-08"
+"TC-CRT-02","05 Shopping Cart","Add several books and check item count and subtotal","Three different books are in stock","1. Add the first book to the cart
+2. Add the second and third books
+3. Open the cart","- All three books are listed
+- Item count is 3
+- Subtotal equals the sum of the three prices","High","Regression","FR-08"
+"TC-CRT-03","05 Shopping Cart","Quantity boundaries when adding a book","A book with plenty of stock exists","1. Enter quantity 1 and click Add to Cart
+2. Enter quantity 5 and click Add to Cart
+3. Enter quantity 6 and click Add to Cart
+4. Enter quantity 0 and then -1
+5. Enter quantity 2.5 and then abc","- 1 and 5 are added
+- 6 is rejected with ""Maximum 5 copies per book""
+- 0 and -1 are rejected with ""Minimum 1 copy""
+- 2.5 and abc are rejected with ""Whole numbers only""","High","Negative; Regression; Automation Candidate","FR-08"
+"TC-CRT-04","05 Shopping Cart","Quantity higher than the available stock","Only 3 copies of a book are in stock","1. Enter quantity 4
+2. Click Add to Cart","- Message ""Only 3 copies available"" is shown
+- Nothing is added to the cart","Medium","Negative","FR-08"
+"TC-CRT-05","05 Shopping Cart","Out-of-stock book cannot be added to the cart","A book has 0 copies","1. Open the details page of the book
+2. Try to click Add to Cart","- Stock status shows ""Out of stock""
+- The Add to Cart button is disabled","High","Negative; Regression","FR-08"
+"TC-CRT-06","05 Shopping Cart","Change the quantity of a book in the cart","Cart contains one book at Rs. 850","1. Open the cart
+2. Change the quantity from 1 to 3","- Line total becomes Rs. 2,550
+- Cart total updates immediately without refreshing the page","High","Regression; Automation Candidate","FR-09"
+"TC-CRT-07","05 Shopping Cart","Remove a book from the cart","Cart has a book at Rs. 850 and a book at Rs. 1,200","1. Open the cart
+2. Click Remove on the Rs. 850 book","- Only the Rs. 1,200 book remains
+- Subtotal is updated to Rs. 1,200","High","Smoke; Regression; Automation Candidate","FR-09"
+"TC-CHK-01","06 Checkout, Payment and Order Confirmation","Place an order with Cash on Delivery","User is logged in with items in the cart","1. Open the cart and click Checkout
+2. Enter a valid delivery address
+3. Select Cash on Delivery
+4. Click Place Order","- Order is created with the status ""Placed""
+- An order ID is displayed","High","Smoke; Regression; Automation Candidate","FR-10"
+"TC-CHK-02","06 Checkout, Payment and Order Confirmation","Pay with a valid debit or credit card","User is logged in with items in the cart; payment sandbox is available","1. Proceed to checkout and enter a valid address
+2. Select card payment
+3. Enter a valid test card and confirm","- Payment is accepted
+- Order is created and an order ID is displayed","High","Smoke; Regression","FR-10"
+"TC-CHK-03","06 Checkout, Payment and Order Confirmation","Pay with a JazzCash or Easypaisa wallet","User is logged in with items in the cart; wallet sandbox is available","1. Proceed to checkout and enter a valid address
+2. Select JazzCash and complete the payment with a test wallet
+3. Repeat the order using Easypaisa","- Both wallet payments are accepted
+- Orders are created with an order ID each","High","Regression","FR-10"
+"TC-CHK-04","06 Checkout, Payment and Order Confirmation","Card payment is declined","User is on the payment page with items in the cart","1. Select card payment
+2. Enter a test card that the gateway declines
+3. Confirm the payment","- No order is created
+- Message ""Payment failed, please try again"" is shown
+- Cart items are still in the cart","High","Negative; Regression","FR-10"
+"TC-CHK-05","06 Checkout, Payment and Order Confirmation","Wallet payment fails because of a low balance","User is on the payment page; wallet sandbox is available","1. Select JazzCash
+2. Use a test wallet with an insufficient balance
+3. Confirm the payment","- No order is created
+- The user is offered the other payment methods","Medium","Negative","FR-10"
+"TC-CHK-06","06 Checkout, Payment and Order Confirmation","Checkout with required delivery details missing","User is logged in with items in the cart","1. Proceed to checkout
+2. Leave phone number and street address empty
+3. Click Continue","- An error is shown next to each empty field
+- User stays on the same page","Medium","Negative","FR-10"
+"TC-CHK-07","06 Checkout, Payment and Order Confirmation","Guest tries to check out","Visitor is not logged in and has items in the cart","1. Open the cart
+2. Click Checkout","- User is asked to log in or register
+- After logging in the user returns to checkout with the cart intact","High","Negative; Regression","FR-10"
+"TC-CHK-08","06 Checkout, Payment and Order Confirmation","Order total includes the delivery charge","User is logged in with a cart total of Rs. 2,050","1. Proceed to checkout
+2. Check the order summary
+3. Place the order and compare with the confirmation page","- Order summary shows subtotal, flat delivery charge and total
+- Total on the confirmation matches the summary","High","Regression","FR-10"
+"TC-CHK-09","06 Checkout, Payment and Order Confirmation","Gift note length boundaries","User is on the checkout page","1. Tick ""This is a gift"" and leave the note empty
+2. Enter a 1-character note
+3. Enter a 150-character note
+4. Enter a 151-character note","- 0, 1 and 150 characters are accepted and saved with the order
+- 151 characters is rejected with ""Maximum 150 characters""","Medium","Negative; Regression; Automation Candidate","FR-11"
+"TC-CHK-10","06 Checkout, Payment and Order Confirmation","Double-click on Place Order","User is on the final checkout step","1. Double-click the Place Order button
+2. Open My Orders","- Only one order is created
+- Only one payment is requested","High","Negative; Regression","FR-10"
+"TC-CHK-11","06 Checkout, Payment and Order Confirmation","Book sells out before payment is completed","Last copy of a book is in User A's cart","1. User B buys the last copy
+2. User A places the order","- No order is created for that book
+- Message ""This book is no longer available"" is shown
+- Other items stay in User A's cart","High","Negative","FR-10"
+"TC-CHK-12","06 Checkout, Payment and Order Confirmation","Order confirmation shows the order ID and sends an email and an SMS","An order has just been placed","1. Place a Cash on Delivery order
+2. Check the confirmation page
+3. Check the test email inbox and the test phone","- Confirmation page shows an order ID
+- A confirmation email is received
+- A confirmation SMS is received","High","Smoke; Regression","FR-12"
+"TC-ACC-01","07 Wishlist, Account and Orders","Add a book to the wishlist","User is logged in","1. Open a book details page
+2. Click Add to Wishlist
+3. Open the wishlist","- The book appears in the wishlist","Medium","Regression","FR-13"
+"TC-ACC-02","07 Wishlist, Account and Orders","Guest clicks Add to Wishlist","Visitor is not logged in","1. Open a book details page
+2. Click Add to Wishlist
+3. Log in","- The login page is displayed
+- After logging in the book is added to the wishlist","Medium","Negative","FR-13"
+"TC-ACC-03","07 Wishlist, Account and Orders","Move a wishlist book to the cart","A wishlist contains an in-stock book","1. Open the wishlist
+2. Click Move to Cart","- The book is in the cart
+- The book is removed from the wishlist","Medium","Regression","FR-13"
+"TC-ACC-04","07 Wishlist, Account and Orders","Update profile details and change the password","User is logged in","1. Open My Account
+2. Change the name and mobile number and save
+3. Change the password using the correct current password
+4. Log out and log in with the new password","- Profile changes are saved
+- Login with the new password succeeds","Medium","Regression","FR-14"
+"TC-ACC-05","07 Wishlist, Account and Orders","Add and edit a saved delivery address","User is logged in","1. Open My Addresses
+2. Add a new address and save
+3. Edit its street and save
+4. Start checkout","- Address is saved and updated
+- The updated address is offered at checkout","Medium","Regression","FR-14"
+"TC-ACC-06","07 Wishlist, Account and Orders","Save an address with a required field empty","User is editing a saved address","1. Clear the street field
+2. Click Save","- An error message is shown
+- The old address is kept unchanged","Low","Negative","FR-14"
+"TC-ACC-07","07 Wishlist, Account and Orders","View order history","User has placed two orders","1. Open My Orders","- Both orders are listed with date, total and delivery status
+- The newest order is shown first","Medium","Regression","FR-15"
+"TC-ADM-01","08 Admin Catalog Management","Administrator adds a new book","Administrator is logged in to the admin panel","1. Open Add Book
+2. Enter all required details with price Rs. 1,250 and stock 10
+3. Click Save
+4. Search for the book in the store","- The book is saved
+- The book can be found in the store by search","Medium","Smoke; Regression","FR-17"
+"TC-ADM-02","08 Admin Catalog Management","Administrator edits the price and stock of a book","A book exists","1. Open the book in the admin panel
+2. Change the price and stock and save
+3. Open the book in the store","- The store shows the new price and stock status","Medium","Regression","FR-17"
+"TC-ADM-03","08 Admin Catalog Management","Price and stock boundary values in the admin panel","Administrator is adding a book","1. Save prices 0, -50, 1, 100000 and 100001
+2. Save stock -1, 0, 1 and 2.5","- Price 0 and -50 are rejected; 1 and 100000 are saved; 100001 is rejected
+- Stock -1 and 2.5 are rejected; 0 is saved and the book shows ""Out of stock""; 1 is saved","Medium","Negative; Regression; Automation Candidate","FR-17"
+"TC-ADM-04","08 Admin Catalog Management","Duplicate ISBN is rejected","A book with ISBN 9780061122415 exists","1. Add another book with the same ISBN
+2. Click Save","- The book is not saved
+- Message ""A book with this ISBN already exists"" is shown","Low","Negative","FR-17"
+"TC-ADM-05","08 Admin Catalog Management","Customer cannot open an admin page","A customer is logged in","1. Type the address of an admin page in the browser","- Access is denied
+- No admin data is shown","High","Negative; Regression","FR-17"
+"TC-NFR-01","09 Non-Functional Checks","Catalog, search and details pages load within 3 seconds","Normal broadband connection; browser cache cleared","1. Open the catalog page and note the load time
+2. Run a search and note the load time
+3. Open a book details page and note the load time","- Each page loads in 3 seconds or less
+- Search results appear within 2 seconds","High","Regression","NFR-01"
+"TC-NFR-02","09 Non-Functional Checks","Site uses HTTPS and redirects HTTP to HTTPS","Store address is known","1. Open the store with http://
+2. Check the address bar","- The site redirects to https://
+- The page shows a valid secure connection","High","Regression","NFR-02"
+"TC-NFR-03","09 Non-Functional Checks","Account pages are blocked when the user is not logged in","Visitor is not logged in","1. Type the address of My Orders in the browser
+2. Repeat for My Account and Wishlist","- The login page is shown each time
+- No personal data is displayed","High","Negative; Regression","NFR-02"
+"TC-NFR-04","09 Non-Functional Checks","Layout works on a 360 px wide phone screen","A phone or browser mobile mode set to 360 px width","1. Open the homepage, a book page, the cart and checkout","- No horizontal scrolling
+- Buttons and text are readable and tappable","Medium","Regression","NFR-07"
+"TC-NFR-05","09 Non-Functional Checks","Main workflow works on Chrome, Firefox, Edge and Safari","Latest browser versions are installed","1. Search a book, add it to the cart and complete a Cash on Delivery order on each browser","- The workflow completes on all four browsers with the same result","Medium","Regression","NFR-07"
+"TC-NFR-06","09 Non-Functional Checks","Keyboard navigation and image alt text","Homepage is open","1. Use only the Tab and Enter keys to search for a book and add it to the cart
+2. Check that cover images have alt text","- All controls can be reached and used with the keyboard
+- Cover images have alt text","Medium","Regression","NFR-05"
+"TC-NFR-07","09 Non-Functional Checks","Urdu text is displayed right to left without broken characters","Urdu books exist in the catalog","1. Open the catalog, a book details page and the cart with Urdu titles","- Urdu text is right aligned and all characters are joined and readable","Medium","Regression","NFR-08"
+"TC-NFR-08","09 Non-Functional Checks","System handles 1,000 users at the same time","A load testing tool and test environment are available","1. Simulate 1,000 users browsing and searching
+2. Check page response times and errors","- Pages stay usable with no significant slowdown and no errors","Low","Regression; Automation Candidate","NFR-06"
